@@ -2,6 +2,12 @@
 
 An Android app (Kotlin + Jetpack Compose + Material You) that overrides Google Pixel's Always-On Display (`Settings.Secure.doze_always_on`) to behave like Xiaomi's **show for 10 seconds after screen lock** mode.
 
+## Download
+
+- **[Download AOD-Pulse-v1.0.0.apk (891 KB)](https://github.com/rudhra97/AOD-Pulse/raw/main/releases/AOD-Pulse-v1.0.0.apk)**
+  - `minSdk 26` · `targetSdk 35` · Signed with Android Debug key for sideloading
+  - SHA-256: `998c711c68c17222ed2813fc7e96afcddff721679f5c9224216669ec1b6dc85e`
+
 ## How It Works on Pixel Phones
 
 Pixel phones don't expose a native timeout for Always-On Display. AOD Pulse uses a lightweight foreground service (`AodTimerService`) that listens for screen lock/unlock broadcasts and toggles `Settings.Secure.doze_always_on`:
