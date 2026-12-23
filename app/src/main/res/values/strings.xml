@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AOD Pulse</string>
+    <string name="tile_label">AOD Pulse</string>
+    <string name="notification_channel_name">Timed AOD Service</string>
+    <string name="notification_channel_desc">Keeps screen lock detection active so Always-On Display turns off after your timer.</string>
+    <string name="notification_title_armed">AOD Pulse is active</string>
+    <string name="notification_title_countdown">AOD turning off in %1$ds</string>
+    <string name="notification_title_charging">AOD kept on while charging</string>
+    <string name="notification_title_battery_saver">Paused for Battery Saver</string>
+    <string name="notification_text_armed">Shows AOD for %1$ds after screen lock</string>
+    <string name="notification_text_force_flip">Force-flip mode · %1$ds after lock</string>
+    <string name="notification_action_disable">Turn off</string>
+</resources>
